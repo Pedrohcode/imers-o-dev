@@ -1,0 +1,79 @@
+/* Estilos aplicados a todo o corpo (body) da página */
+body {
+    background-color: #f0f8ff; /* Define a cor de fundo do corpo da página como um azul claro (AliceBlue) */
+    color: #333; /* Define a cor do texto principal como um cinza escuro */
+    font-family: Arial, Helvetica, sans-serif; /* Define a família de fontes para o texto, com alternativas */
+    margin: 0; /* Remove a margem padrão do body para que o conteúdo ocupe toda a tela */
+}
+
+/* Estilos para o cabeçalho da página */
+.cabecalho {
+    background-color: rgb(87, 15, 33); /* Define a cor de fundo do cabeçalho */
+    color: white; /* Define a cor do texto do cabeçalho como branco */
+    padding: 20px; /* Adiciona um espaçamento interno de 20 pixels em todos os lados */
+    text-align: center; /* Centraliza o texto e elementos inline dentro do cabeçalho */
+}
+
+/* Estilos para o título principal dentro do cabeçalho */
+.cabecalho__titulo {
+    margin: 0; /* Remove a margem externa padrão do título (h1) */
+    font-size: 2.5em; /* Define o tamanho da fonte (2.5 vezes o tamanho da fonte base do elemento pai) */
+}
+
+/* Estilos para a div que contém os elementos de busca */
+.busca {
+    margin-top: 15px; /* Adiciona uma margem no topo para separar do título */
+}
+
+/* Estilos para o campo de input da busca */
+.busca__input {
+    padding: 10px; /* Adiciona espaçamento interno no campo de texto */
+    width: 300px; /* Define a largura do campo de texto */
+    border: 1px solid #cccccc; /* Adiciona uma borda cinza clara de 1 pixel */
+    border-radius: 5px; /* Arredonda os cantos da borda */
+}
+
+/* Estilos para o botão de busca */
+.busca__botao {
+    padding: 10px 15px; /* Adiciona espaçamento interno (10px em cima/baixo, 15px nos lados) */
+    background-color: #005f5f; /* Define a cor de fundo do botão */
+    color: white; /* Define a cor do texto do botão como branco */
+    border: none; /* Remove a borda padrão do botão */
+    border-radius: 5px; /* Arredonda os cantos do botão */
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" ao passar por cima, indicando que é clicável */
+}
+
+/* Estilos para a área de conteúdo principal */
+.conteudo-principal {
+    padding: 20px; /* Adiciona espaçamento interno */
+    min-height: calc(100vh - 230px); /* Calcula a altura para que o rodapé fique no final */
+}
+
+/* Estilos para o rodapé da página */
+.rodape {
+    background-color: #333; /* Define a cor de fundo do rodapé como cinza escuro */
+    color: white; /* Define a cor do texto do rodapé como branco */
+    padding: 20px; /* Adiciona espaçamento interno */
+    text-align: center; /* Centraliza o conteúdo do rodapé */
+}
+
+./* Estilos para a lista não ordenada (ul) dentro do rodapé */
+.rodape__lista {
+    list-style: none; /* Remove os marcadores (bolinhas) da lista */
+    padding: 0; /* Remove o espaçamento interno padrão da lista */
+    margin: 0; /* Remove a margem externa padrão da lista */
+    display: flex; /* Ativa o layout flexbox para os itens da lista */
+    justify-content: center; /* Centraliza os itens da lista horizontalmente */
+    gap: 20px; /* Adiciona um espaço de 20px entre cada item da lista */
+}
+
+./* Estilos para os links (a) dentro dos itens do rodapé */
+.rodape__item a {
+    color: white; /* Define a cor do texto do link como branco */
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+}
+
+./* Estilo que se aplica quando o mouse está sobre o link do rodapé */
+.rodape__item a:hover {
+    text-decoration: underline; /* Adiciona um sublinhado ao passar o mouse sobre o link */
+}

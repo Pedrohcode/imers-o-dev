@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="alura.css">
+    <title>Base de conhecimento</title>
+</head>
+<body>
+    <header class="cabecalho"> 
+        <h1 class="cabecalho__titulo">Base de conhecimento</h1>
+
+        <div class="busca">
+            <input 
+                id="barra-pesquisa"
+                class="busca__input" 
+                type="text" 
+                placeholder="Digite uma linguagem de programação"
+            >
+            <button class="busca__botao" onclick="iniciarBusca()">Buscar</button>
+        </div>
+    </header> 
+
+    <main>
+        <section class="card-container"></section>
+    </main>
+
+    <footer class="rodape">
+        <ul class="rodape__lista">
+            <li class="rodape__item">
+                <a href="https://github.com/Pedrohcode" target="_blank">Github</a>
+            </li>
+            <li class="rodape__item">
+                <a href="https://www.linkedin.com/in/pedro-henrique-dos-santos-maria-70aaa0278/" target="_blank">Linkedin</a>
+            </li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
